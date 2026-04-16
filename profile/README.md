@@ -4,6 +4,8 @@ Technical Architect specializing in Python microservices, distributed systems, a
 
 I design and build **production-grade backend systems** — from JWT authentication services to observability platforms — with a focus on clean architecture, testability, and developer experience.
 
+🌐 **Portfolio:** [vyavasthita.github.io](https://vyavasthita.github.io/)
+
 ---
 
 ## Featured Projects
